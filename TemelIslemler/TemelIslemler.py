@@ -7,6 +7,7 @@ giris = """
 (5) Us Alma Islemi
 """
 
+
 # Menuyu ekrana yazdirma ve kullanicidan islem secmesini isteme
 print(giris)
 soru = input("Lutfen yapmak istediginiz islemi seciniz (1/2/3/4/5): ")
